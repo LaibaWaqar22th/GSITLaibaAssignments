@@ -14,10 +14,13 @@ public class Program6_Factors {
 		while(div<=num)
 		{
 			if(num%div==0)
+				if(div!=1)
 				factors=factors+", "+div;
+				else
+					factors=factors+div;
 			div++;
 		}
-		System.out.println(factors.substring(2));
+		System.out.println(factors);
 	}
 
 }
