@@ -25,6 +25,7 @@ public class Program5_Factorial {
 		}
 
 		System.out.println(factorialStr.substring(1)+" = "+factorial);
+		sc.close();
 	}
 
 }

@@ -31,6 +31,7 @@ public class Program7_CalculatorUsingSwitch {
 		default: System.out.println("Invalid Operator!!!");
 		}
 
+		sc.close();
 	}
 
 }

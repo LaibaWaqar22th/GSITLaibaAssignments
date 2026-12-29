@@ -27,6 +27,8 @@ public class Program8_GreatestCommonDivisor {
 			div++;
 		}
 		System.out.println("GCD = "+gcd);
+		
+		sc.close();
 
 	}
 
